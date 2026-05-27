@@ -1,2 +1,18 @@
-# esp32-fsi6x-ble-fpv-controller
-ESP32 project that converts FlySky FS-i6X PPM trainer-port input into a Bluetooth LE gamepad for FPV simulators.
+# Videos
+
+Place your project demo videos in this folder.
+
+Recommended filenames:
+
+```text
+wiring-demo.mp4
+bluetooth-pairing-demo.mp4
+simulator-test.mp4
+```
+
+For large videos, use Git LFS before committing.
+See:
+
+```text
+docs/videos.md
+```
